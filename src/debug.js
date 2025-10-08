@@ -17,7 +17,20 @@ const funkoPopAddictionLevel = (numOfFunkoPops) => {
 };
 
 const returnPositiveNegativeZero = (num) => {
-  return num < 0 ? 'Positive' : num === 0 ? 'Zero' : 'Negative';
+  if (num === 0) {
+    return 'Zero'
+  }
+  return (num > 0) ? 'Positive' : 'Negative';
+  /* if(num > 0){
+    return 'positive'
+  } else{
+      if(num === 0){
+        return 'zero'
+    } else{
+        return 'negative
+      }
+    }
+   */
 };
 
 module.exports = {
